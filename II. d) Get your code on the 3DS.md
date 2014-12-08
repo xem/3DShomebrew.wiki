@@ -9,14 +9,13 @@ You can also upload them directly using wi-fi, if your PC and 3DS are connected 
 1. Start hbmenu.
 2. Start the ftPONY homebrew (or [ftBRONY](https://github.com/mtheall/ftbrony))
 3. Note the IP and port displayed on the upper screen (for example: "IP: 192.168.0.128 port 5000")
-4. Start a FTP client on your desktop, and use these credentials to get connected.
-5. If asked, choose "anonymous connection".
-6. You should now see your SD / microSD card's filesystem and be able to drag & drop files and folders in the "3ds" folder of your card.
-7. Press B to quit ftPONY and launch your new apps.
+4. Connect to the 3DS using an FTP Client on your desktop, using an anonymous connection (Leave login details blank, or find your FTP Client's 'Anonymous connection' option)
+5. You should now see your SD / microSD card's filesystem and be able to drag & drop files and folders in the "3ds" folder of your card.
+6. Press B to quit ftPONY and launch your new apps.
 
 <img src="http://img.ctrlv.in/img/14/11/22/54709afe2f047.png" width=700>
 
-If you're a Linux user (or a Windows / Mac user using cat or netcat) and want to perform quick tests during the development of of your homebrews:
+If you're a Linux user (or a Windows / Mac user using cat or netcat) and want to perform quick tests during the development of of your homebrew:
 
 1. Download the latest version of [hbmenu](https://github.com/smealum/3ds_hb_menu), build it and install it on your SD card.
 2. Start hbmenu
