@@ -9,7 +9,7 @@ This needs to be done only once:
 - Start the game Cubic Ninja, choose "Create", then "QR code", and finally "Scan QR code". 
 - Scan the QR Code, then follow on-screen instructions to enable the exploit and start hbmenu.
 
-The next times you turn your console on, just launch Cubic Ninja, choose "Create", then "QR code" and hbmenu will start directly.
+The next time you turn on your console, just launch Cubic Ninja, choose "Create", then "QR code" and hbmenu will start directly.
 
 <img src="http://img.ctrlv.in/img/14/11/22/54709c512ae72.png" width=400>
 
