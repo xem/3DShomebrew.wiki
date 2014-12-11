@@ -12,7 +12,7 @@ Note: C++11 is, in fact supported on DevKitPro
 
 **DevKitPro**
 
-A version of the GCC compiler specifically made for homebrew development on a variety of platforms. You can install it on Windows, Linux, and Mac OS X, and it can produce software for (among others) Gameboy Advance, Nintendo DS, Nintendo 3DS, Playstation Portable, Nintendo Gamecube, and many more targets.
+A version of the GCC compiler specifically made for homebrew development on a variety of platforms. You can install it on Windows, Linux, and Mac OS X, and it can produce software for (among others) Gameboy Advance, Nintendo DS, Nintendo 3DS, Playstation Portable, Nintendo Gamecube, and more.
 
 **Compiler**
 
@@ -30,4 +30,3 @@ A program that takes the various compiled parts created by the compiler, and com
 
 In the context of Files, it refers to the executable application file. Ie: on windows this would be *.exe files.
 In the context of writing code, it refers to numbers and data formatted as 1's and 0's, also known as bits.
-
