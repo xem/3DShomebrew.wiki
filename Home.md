@@ -1,13 +1,13 @@
-This document will explain how to develop homebrew (applications / games) for Nintendo 3DS, 2DS and New 3DS in detail.
+Welcome!
 
-We will write them in C/C++, with ctrulib's help, and play them with Ninjhax and hbmenu.
+This document will explain how to develop homebrews (applications, games) for Nintendo 3DS, 2DS and New 3DS.
 
-Basic notions of programming are required, even if they come from another language (Java, PHP, JS, ...).
+We will program in C, and a prior knowledge of programming is required.
 
-If you're not so familiar with programming, you can take a look at this great C course for the basics: [Cprogramming](http://www.cprogramming.com/tutorial.html).
+If you're a behinner, you can learn the basics here: [Cprogramming](http://www.cprogramming.com/tutorial.html).
 
 Note that the 3DS homebrew scene is very young, and many things are unfinished, or not yet supported. (see the [limitations](https://github.com/xem/3DShomebrew/wiki/Limitations) page).
 
-But we're here to make it as simple as possible!
+But we're here to make it as simple as possible, and we will adapt this tutorial after each new discovery.
 
 Happy coding!
