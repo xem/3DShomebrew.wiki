@@ -6,8 +6,8 @@ Follow these steps to install hbmenu (the homebrew launcher) on your 3DS. This n
 
 - Download [Ninjhax's homebrew starter kit](http://smealum.net/ninjhax/dl/starter.zip) and unzip it at the root of your micro/SD card.
 - Insert the micro/SD card in your console.
-- Go on Ninjhax's website and [generate the QR code corresponding to your console's firmware].(http://smealum.net/ninjhax/#qrcode).
-- Start the game Cubic Ninja, choose "Create", then "QR code", and finally "Scan QR code". 
+- Go on Ninjhax's website and [generate the QR code corresponding to your console's firmware](http://smealum.net/ninjhax/#qrcode).
+- Start the 3DS, launch the game Cubic Ninja, choose "Create", then "QR code", and finally "Scan QR code". 
 - Scan the QR Code, then follow on-screen instructions to enable the exploit and start hbmenu.
 
 The next time you turn on your console, just launch Cubic Ninja, choose "Create", then "QR code" and hbmenu will start directly.
