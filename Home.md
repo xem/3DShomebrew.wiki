@@ -1,10 +1,10 @@
 Welcome!
 
-This document will explain how to develop homebrews (applications, games) for Nintendo 3DS, 2DS and New 3DS.
+This document will explain how to develop homebrews (applications, games) for Nintendo 3DS, 3DS XL, 2DS and New 3DS.
 
-We will program in C, and a prior knowledge of programming is required.
+We will program in C/C++, and a prior knowledge of programming is required.
 
-If you're a behinner, you can learn the basics here: [Cprogramming](http://www.cprogramming.com/tutorial.html).
+If you're a beginner, you can learn the basics here: [Cprogramming](http://www.cprogramming.com/tutorial.html).
 
 Note that the 3DS homebrew scene is very young, and many things are unfinished, or not yet supported. (see the [limitations](https://github.com/xem/3DShomebrew/wiki/Limitations) page).
 
