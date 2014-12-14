@@ -11,3 +11,6 @@ Note that the 3DS homebrew scene is very young, and many things are unfinished, 
 But we're here to make it as simple as possible, and we will adapt this tutorial after each new discovery.
 
 Happy coding!
+
+
+P.S. In this project, we also [build tools](https://github.com/xem/3DShomebrew/blob/gh-pages/tools.md) and [document ctrulib's API](https://github.com/xem/3DShomebrew/blob/gh-pages/documentation.md).
