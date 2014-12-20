@@ -1,4 +1,4 @@
-If it's not done yet, enable and configure your 3DS's Internet connexion.
+If it's not done yet, enable and configure your 3DS's Internet connection.
 
 If asked, do NOT install the latest firmware update, because it is higher than 9.2.0 and not compatible with our exploit.
 
