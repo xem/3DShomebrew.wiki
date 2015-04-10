@@ -9,3 +9,5 @@ Here's what you need to install on your computer:
 Please create a working folder to keep all your 3DS projects. (for example ````C:\3ds````).
 
 Linux users: you'll find more setup info on [3Dbrew](http://3dbrew.org/wiki/Setting_up_Development_Environment).
+
+Mac users: you write your code using Apple's Xcode. We will need to look into how to set everything up as is currently the case with the latest ctru templates but you will be able to get the basics going by following the steps below.
