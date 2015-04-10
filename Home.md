@@ -8,8 +8,7 @@ If you're a beginner, you can learn the basics here: [Cprogramming](http://www.c
 
 Note that the 3DS homebrew scene is very young, and many things are unfinished, or not yet supported. (see the [limitations](https://github.com/xem/3DShomebrew/wiki/Limitations) page).
 
-But we're here to make it as simple as possible, and we will adapt this tutorial after each new discovery.
-
+But we're here to make it as simple as possible, and we will update as much as we can when things change. You can browse the steps/parts of the tutorial by browsing the list on the right ->
 Happy coding!
 
 
