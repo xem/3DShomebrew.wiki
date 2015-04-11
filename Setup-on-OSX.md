@@ -11,7 +11,7 @@ Make sure xcode is updated to the latest version (currently 6.2) by updating it 
 then decide where you want your project folder to live. I put my 3ds dev folder in Documents in my home folder so my setup looks like this: ````~/Documents/3ds/testproject````
 Inside of there make sure to at least have a ````source````, and ````data```` folder. Then create an empty file called main.cpp or main.c, depending on which language you want to use, and save it inside of your newly created source folder.
 
-Then download a copy of the makefile, I grabbed mine from the ctru github [here](https://github.com/smealum/ctrulib/blob/master/examples/graphics/printing/hello-world/Makefile) you can click raw and copy paste the text into a file called 'makefile' but make sure it doesn't have a file extension like .txt (right click the ````file > get info````, and change the ````filename and extension```` box if you need to). Save the makefile next to the source and data folders.
+Then download a copy of the makefile, I grabbed mine from the ctru github [here](https://github.com/smealum/ctrulib/blob/master/examples/graphics/printing/hello-world/Makefile) you can click raw and copy paste the text into a file called 'makefile' but make sure it doesn't have a file extension like .txt (right click the file and pick ````get info````. Change the ````filename and extension```` box if you need to). Save the makefile next to the source and data folders.
 
 ##Create Xcode Project##
 Next up we will need to make an xcode project. Go ahead and create one. When the ````choose a template```` window comes up, go into ````OS X > Other > External Build System```` and click Next.
