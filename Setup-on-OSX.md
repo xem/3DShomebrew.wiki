@@ -21,5 +21,8 @@ Click the project in the sidebar and you should see a bunch of settings. Under t
 Next, click the Build settings tab, and then click the '+' just left of the search box.
 pick 'Add User-defined setting'. Create two of them. Name the first DEVKITPRO, and the second DEVKITARM.
 to find the values to put there, first open op a terminal window and type ````echo $DEVKITPRO````. You can just copy paste the text it will print. then set DEVKITARM to ````$(DEVKITPRO)/devkitARM````.
+
+Finally, we need to change the paths Xcode uses to write compilation files to.
+In Xcode Preferences, go to the ````Locations```` tab, and click ````Advanced...```` on the ````Derived Data```` section. Then click ````Custom````, and set it to ````Relative to Workspace````.
 ##Done!##
 You should now be able to compile code for the 3ds using ctrulib and xcode!
