@@ -1,5 +1,5 @@
 ##Notes##
-The setup described on this page does not reflect the latest Windows setup, but is functional. Setting up a working copy of Citra is something we will describe in the future.
+The setup described on this page does not reflect the latest Windows setup, but is functional. In the mean time you can grab a copy of citra that will run your 3dsx files from the citra [website](http://citra-emu.org/#download)
 
 ~ is the unix way of writing <your home folder>. When you see ~/Documents, it means the Documents folder in your home folder. When you type ````ls ~/```` and press enter in a console window, you'll see that it will list the folders inside of your home folder.
 
