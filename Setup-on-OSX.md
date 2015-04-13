@@ -4,7 +4,7 @@ The setup described on this page does not reflect the latest Windows setup, but 
 ~ is the unix way of writing <your home folder>. When you see ~/Documents, it means the Documents folder in your home folder. When you type ````ls ~/```` and press enter in a console window, you'll see that it will list the folders inside of your home folder.
 
 ##Install devkitpro##
-Install devkitpro and aemstro on your own. devkitpro comes with a .pl installer for the mac. You can run this by opening up a terminal window, typing ````sudo perl```` and dragging the .pl file on the terminal window. then press enter. It will ask you to type your password. Type it and press enter (it will not show that you're typing). This will install devkitpro into your home folder.
+Install devkitpro and aemstro on your own. devkitpro [download](http://sourceforge.net/projects/devkitpro/files/Automated%20Installer/) comes as a perl-based installer for the mac. You'll need the on named ````devkitARMupdate.pl```` Once download, you can run this by opening up a terminal window, typing ````sudo perl```` and dragging the .pl file on the terminal window. Then press enter. It will ask you to type your password. Type it and press enter (it will not show that you're typing). This will install the ARM bits of devkitpro into your home folder.
 
 ##Prepare project folder##
 Make sure xcode is updated to the latest version (currently 6.2) by updating it via the app store.
