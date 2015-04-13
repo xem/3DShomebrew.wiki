@@ -54,7 +54,7 @@ In order for Build and Run/Emulate to work, we need to make sure to build before
 Note: you could make your own build that doesn't clean, or your own emulate that doesn't build here, if you wanted to.
 We are done with the target/scheme/actions (confusing, I know) now.
 ###Makefile adjustments###
-For our new build actions to work, we will need to make some changes to our makefile, so open it up in a text/code editor. Find a section that has ````$(BUILD):```` and ````clean:````, and paste the following code just before the ````#---```` with the ````else```` below it:
+For our new build actions to work, we will need to make some changes to our makefile, so open it up in a text/code editor. Find a section that has ````$(BUILD):```` and ````clean:````, and paste the following code just before the ````#---```` with the ````else```` below it.
 
     run:	
         @$(CITRABIN) $(TARGET).3dsx
