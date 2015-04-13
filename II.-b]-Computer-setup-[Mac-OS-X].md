@@ -19,7 +19,7 @@ Then name your project. the name doesn't matter much so i called mine 'a'. It wi
 
 Next we will need to add the source code to the project, since our blank one doesn't know how to do anything. In the sidebar, right click the project and choose ````add files to <yourprojectname>````. You will not be able to see your code files in the window that pops up. That's alright. Go up one folder (you can press ````cmd+up arrow```` to do this) and click your ````source```` folder, leave everything set to the defaults and continue. You will now see your source files in xcode, but you will not be able to compile anything yet.
 
-Click the project in the sidebar and you should see a bunch of settings. Under the ````Info```` tab, set ````Directory```` to ````../$(PROJECTDIR)````
+Click the project in the sidebar and you should see a bunch of settings. Under the ````Info```` tab, set ````Directory```` to ````../````
 Next, click the Build settings tab, and then click the ````+```` just left of the search box.
 pick ````Add User-defined setting````. Create two of them. Name the first DEVKITPRO, and the second DEVKITARM.
 to find the values to put there, first open op a terminal window and type ````echo $DEVKITPRO````. You can just copy paste the text it will print. then set DEVKITARM to ````$(DEVKITPRO)/devkitARM````.
