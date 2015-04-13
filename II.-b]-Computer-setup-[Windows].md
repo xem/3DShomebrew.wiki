@@ -10,4 +10,4 @@ Please create a working folder to keep all your 3DS projects. (for example ````C
 
 Linux users: you'll find more setup info on [3Dbrew](http://3dbrew.org/wiki/Setting_up_Development_Environment).
 
-Mac users: you write your code using Apple's Xcode. We will need to look into how to set everything up as is currently the case with the latest ctru templates but you will be able to get the basics going by following the steps outlined [here](https://github.com/xem/3DShomebrew/wiki/Setup-on-OSX)
+Mac users: you write your code using Apple's Xcode. We will need to look into how to set everything up as is currently the case with the latest ctru templates but you will be able to get the basics going by following the steps outlined [here](https://github.com/xem/3DShomebrew/wiki/II.-b%5D-Computer-setup-%5BMac-OS-X%5D)
