@@ -24,4 +24,4 @@ Windows users: if you get compilation errors during the build, check your enviro
 - Click "Environment Variables..." (on the bottom).
 - Highlight the "PATH" variable (on top), click "Edit...".
 - Check that your DevkitARM and Python install folders are present (ex: "C:\DevkitPro\DevkitARM\bin", "C:\Python34").
-- If one (or both) are not present, add them at the end, saparated by ";". Save and quit.
+- If one (or both) are not present, add them at the end, separated by ";". Save and quit.
