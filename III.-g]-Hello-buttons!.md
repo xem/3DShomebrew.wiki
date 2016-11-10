@@ -12,7 +12,7 @@ KEY_DRIGHT
 KEY_DLEFT
 KEY_DTOUCH(Doesn't really handles touch)
 ````
-best used in 'if' and 'else' statements and are always before:
+best used in 'if' and 'else' statements and are always after:
 ````C
 hidScanInput();
 u32 kDown = hidKeysDown(); //hidKeysDown returns information about which buttons have been just pressed (and they weren't in the previous frame)
