@@ -1,6 +1,7 @@
 Here's what you need to install on your computer:
 
-- The latest version of [DevkitPro](http://devkitpro.org). You can choose to install only DevkitARM + ctrulib.
+- The latest version of [DevkitPro](http://devkitpro.org). You can choose to install only DevkitARM(recommended).
+- A fresh install of [CTRULIB](https://github.com/smealum/ctrulib). Unzip it, go to the folder with a "Makefile" in it, open command prompt there by SHIFT and Right-Click and type "make".
 - Download [Aemstro](https://github.com/smealum/aemstro) and place its content in "msys", inside your devkitPro install folder. (ex: ````C:\devkitPro\msys````).
 - A C/C++ code editor, such as [Netbeans](https://netbeans.org/downloads), [notepad++](http://notepad-plus-plus.org) or [Sublime Text](http://www.sublimetext.com)
 - An FTP client like [FileZilla](https://filezilla-project.org) or [WinSCP](http://winscp.net).
