@@ -1,4 +1,4 @@
-##3DS homebrews limitations 
+## 3DS homebrews limitations 
 
 Current limitations of homebrews powered by Ninjhax:  
 - Ninjhax currently allows users to access only 64MB of RAM, even on the New 3DS.
