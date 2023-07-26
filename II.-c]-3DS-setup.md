@@ -1,1 +1,3 @@
-ok, so i will add this page in one minute (nijahax is old)
+bro, go search 3DS Homebrew Guide and dont click a video
+# WHERE IS THE OLD PAGE
+outdated
