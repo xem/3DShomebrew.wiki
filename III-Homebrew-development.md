@@ -1,4 +1,4 @@
-First, download the following file and unzip it in your working directory: [project template](http://xem.github.io/3DShomebrew/tutorial/template.zip).
+* First, download the following file and unzip it in your working directory: [project template](http://xem.github.io/3DShomebrew/tutorial/template.zip).
 
 You can also browse its content [here](https://github.com/xem/3DShomebrew/tree/gh-pages/tutorial/template).
 
