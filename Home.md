@@ -1,4 +1,4 @@
-Warning: This whole thing is very old and outdated!!
+Warning: This whole tutorial is very old and outdated!!
 
 Welcome!
 
