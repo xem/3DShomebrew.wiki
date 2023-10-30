@@ -1,3 +1,5 @@
+Warning: This whole thing is very old and outdated!!
+
 Welcome!
 
 This document will explain how to develop homebrews (applications, games) for Nintendo 3DS, 3DS XL, 2DS and New 3DS.
